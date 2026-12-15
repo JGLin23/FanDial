@@ -1,0 +1,11 @@
+name: Idea or feedback
+description: Suggest a feature or a change to the interface.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like FanDial to do, and why? Describe it in words — FanDial can't accept code (see CONTRIBUTING.md).
+    validations:
+      required: true

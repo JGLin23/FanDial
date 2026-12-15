@@ -1,0 +1,39 @@
+FanDial
+Copyright 2026 John Lin
+
+Licensed under the PolyForm Noncommercial License 1.0.0. See LICENSE.
+
+
+Third-party code
+----------------
+
+FanDial contains no third-party source code and has no third-party
+dependencies. It is built only with Apple's own SDK frameworks (Foundation,
+AppKit, SwiftUI, Observation, IOKit and ServiceManagement).
+
+
+How FanDial talks to the SMC
+----------------------------
+
+Fan speeds and temperatures live in the Mac's System Management Controller
+(SMC), which macOS exposes through the AppleSMC kernel driver. Apple does not
+document that driver's interface. FanDial's code for it
+(Sources/FanKit/SMC.swift) was written for this project. It uses only facts
+about the interface that every program talking to the driver has to use to
+work at all:
+
+  - the user-client selector, the size of the request/reply block, the byte
+    positions of the fields FanDial reads and writes, and the request codes;
+  - the names of SMC keys (for example #KEY, FNum, F0Ac, F0Tg, F0Md, Ftst)
+    and the encodings of their value types (flt, fpe2, sp78, ui8, ...);
+  - the order of writes that hands fan control over from macOS and back.
+
+These facts are widely documented by the Mac community; FanDial does not copy
+or include code from other SMC or fan-control projects.
+
+
+Trademarks
+----------
+
+Apple, Mac, macOS, MacBook and Apple Silicon are trademarks of Apple Inc.
+FanDial is an independent project and is not affiliated with Apple Inc.

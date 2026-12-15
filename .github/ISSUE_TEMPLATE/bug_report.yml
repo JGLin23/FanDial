@@ -1,0 +1,44 @@
+name: Bug report
+description: Something in FanDial doesn't work as expected.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please describe the problem in words: FanDial can't accept code or patches (see CONTRIBUTING.md).
+        **Security problems:** don't file them here — report them privately (see SECURITY.md).
+  - type: input
+    id: mac
+    attributes:
+      label: Mac model
+      placeholder: MacBook Pro 14-inch, M3 Pro, 2023
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: macOS 26.1
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: FanDial version
+      description: ⚙︎ → 关于 FanDial (About FanDial)
+      placeholder: 1.0.0 (1)
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what happened, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: status
+    attributes:
+      label: Fan status (for fan problems)
+      description: "Output of: /Applications/FanDial.app/Contents/MacOS/fandial-helper status"
+      render: json

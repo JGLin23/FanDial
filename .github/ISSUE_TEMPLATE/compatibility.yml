@@ -1,0 +1,50 @@
+name: Compatibility report
+description: Tell us whether FanDial works on your Mac model.
+labels: [compatibility]
+body:
+  - type: markdown
+    attributes:
+      value: Fan control differs between Mac models and macOS versions. Reports that it works are just as useful as reports that it doesn't.
+  - type: input
+    id: mac
+    attributes:
+      label: Mac model
+      placeholder: MacBook Air 13-inch, M2, 2022
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: macOS 26.1
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: FanDial version
+      placeholder: 1.0.0 (1)
+    validations:
+      required: true
+  - type: dropdown
+    id: works
+    attributes:
+      label: Does manual fan control work?
+      options:
+        - "Yes"
+        - Partly
+        - "No"
+        - This Mac has no fans
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything unusual — for example the speed you set wasn't reached, or the fans went back to automatic on their own.
+  - type: textarea
+    id: status
+    attributes:
+      label: Fan status
+      description: "Output of: /Applications/FanDial.app/Contents/MacOS/fandial-helper status"
+      render: json

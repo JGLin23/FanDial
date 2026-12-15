@@ -1,0 +1,39 @@
+<img align="right" src="docs/icon.png" width="72" alt="">
+
+# FanDial
+
+在 Mac 菜单栏查看风扇转速和 CPU、GPU 温度。如果机型支持，还可以单独或同步调节风扇转速。
+
+[English](README.md) · [反馈问题](https://github.com/JGLin23/FanDial/issues/new/choose)
+
+## 下载与安装
+
+首个公开版本正在测试中。发布后，请从 [GitHub Releases](https://github.com/JGLin23/FanDial/releases) 下载 `FanDial-<版本号>.zip`。**Source code** 压缩包不含应用程序。
+
+需要 macOS 14 或更高版本。安装包同时包含 Apple 芯片和 Intel 版本。可读取的温度和可用的风扇控制功能因机型而异。
+
+1. 解压下载的文件，将 **FanDial** 拖入「应用程序」文件夹并打开。
+2. 点击菜单栏的风扇图标，即可查看温度和转速。只查看数据无需安装辅助程序。
+3. 如需调速，请使用管理员账户登录，点击「安装辅助程序」并授权。[辅助程序](SECURITY.md)以 root 权限运行。
+
+## 调节风扇
+
+- 选择「自动」可让 macOS 管理散热。选择「低速」「中速」「高速」或「全速」即可手动调速。
+- 将指针移到风扇上，滚动鼠标滚轮或按 **↑ / ↓** 微调转速。按住 **Shift** 再按方向键可加大调整幅度。
+- 点击风扇之间的**链条图标**，可切换同步调速和单独调速。
+
+> Mac 温度升高时，固定转速可能无法满足散热需求。请勿同时使用多个调速工具。结束手动调速后，切回「自动」，并确认每个风扇都显示「自动调节」。[查看安全说明](DISCLAIMER.md)
+
+## 卸载
+
+确认已恢复自动调节后，退出 FanDial，将应用移到废纸篓。如果安装过辅助程序，还需在「终端」中单独移除。
+
+```sh
+sudo rm /Library/PrivilegedHelperTools/fandial-helper
+```
+
+---
+
+FanDial 可离线使用，设置保存在本机。[非商业用途免费](LICENSE)。如需商业授权，请[联系 John Lin](mailto:johnlin.developer@gmail.com)。
+
+[隐私政策](PRIVACY.md) · [安全说明](SECURITY.md) · [反馈指南](CONTRIBUTING.md) · [版权声明](NOTICE)
