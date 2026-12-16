@@ -14,7 +14,9 @@ Starting with version 1.0.1, FanDial checks for updates once a day by default wh
 
 FanDial requests the [latest public release](https://api.github.com/repos/JGLin23/FanDial/releases/latest) from GitHub over HTTPS. GitHub receives your IP address and standard request information, including a user agent identifying FanDial. The request includes no fan readings, preferences, account credentials or unique device identifier. FanDial compares versions on your Mac.
 
-An available update appears in the menu bar and in the FanDial panel. If you follow the link, your browser opens GitHub. You decide whether to download and install the update. GitHub handles requests and downloads under its [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+FanDial 1.0.1 opens the GitHub release page when you select an update. Starting in 1.0.2, selecting **Update to … and restart** requests the current release metadata again and downloads its disk image directly from GitHub and its release asset servers. GitHub may count the download. FanDial makes no separate report about whether installation succeeded. A scheduled check does not download an installer.
+
+FanDial checks the disk image and app with macOS code-signing and notarization services. macOS may contact Apple during verification. A temporary copy is used during replacement and can be kept if recovery fails. The manual download and project links open your browser. GitHub handles requests and downloads under its [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 FanDial has no analytics, advertising, accounts, tracking or automatic crash reporting. Version 1.0.0 made no update requests.
 

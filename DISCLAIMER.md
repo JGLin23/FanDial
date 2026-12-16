@@ -32,7 +32,7 @@ Changing fan speeds requires root. The first time you use manual mode, FanDial a
 
 ## 5. Privacy
 
-Fan speeds, temperatures and preferences stay on your Mac. From version 1.0.1, FanDial contacts GitHub to check for new releases once a day by default or when you request a check. GitHub receives standard connection information such as your IP address. You can turn off automatic checks in the gear menu. The helper never uses the network.
+Fan speeds, temperatures and preferences stay on your Mac. From version 1.0.1, FanDial contacts GitHub to check for new releases once a day by default or when you request a check. GitHub receives standard connection information such as your IP address. You can turn off automatic checks in the gear menu. From 1.0.2, clicking the update button downloads the installer from GitHub and restarts FanDial after verification. Fans controlled by FanDial return to automatic mode before replacement. The helper never uses the network.
 
 ## 6. Trademarks
 

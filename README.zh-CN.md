@@ -8,11 +8,11 @@
 
 ## 下载与安装
 
-[**下载 FanDial 1.0.1（DMG）**](https://github.com/JGLin23/FanDial/releases/download/v1.0.1/FanDial-1.0.1.dmg) · [全部版本](https://github.com/JGLin23/FanDial/releases)
+[**下载 FanDial 1.0.2（DMG）**](https://github.com/JGLin23/FanDial/releases/download/v1.0.2/FanDial-1.0.2.dmg) · [全部版本](https://github.com/JGLin23/FanDial/releases)
 
 需要 macOS 14 或更高版本，支持 Apple 芯片和 Intel。温度传感器和风扇控制功能因机型而异。
 
-1. 双击 `FanDial-1.0.1.dmg`，将左侧的 **FanDial** 拖到右侧的 **Applications（应用程序）**。
+1. 双击 `FanDial-1.0.2.dmg`，将左侧的 **FanDial** 拖到右侧的 **Applications（应用程序）**。
 2. 复制完成后，推出 FanDial 磁盘映像。在访达的「应用程序」中打开 **FanDial**。
 3. 点击屏幕右上方菜单栏的风扇图标打开面板。FanDial 启动时不会弹出主窗口，也不会在程序坞中常驻。
 
@@ -20,9 +20,11 @@
 
 ## 更新
 
-**从 1.0.0 升级**时，请先切回「自动」，确认所有风扇都显示「自动调节」，退出 FanDial，再用新版替换「应用程序」中的旧版。
+使用 1.0.0 或 1.0.1 时，需要最后一次手动升级。请先切回「自动」，确认所有风扇都显示「自动调节」，再退出 FanDial，替换「应用程序」中的旧版。
 
-从 1.0.1 起，FanDial 默认每天向 GitHub 检查一次更新。发现新版后，菜单栏会出现下载箭头。点击 FanDial 图标，再点面板里的版本提示，即可打开下载页。齿轮菜单里可以手动「检查更新」，也可以关闭「自动检查更新」。应用不会自动下载或安装。
+从 1.0.2 起，发现新版本后，点一下面板里的「更新至 … 并重启」。FanDial 会从 GitHub 下载并验证 DMG，将它正在控制的风扇切回自动，然后安装新版并重启。重启后不会恢复此前的手动转速。下载时可以取消。如果没有写入权限，或更新无法通过验证，可通过「手动下载」查看发布页。
+
+默认每天检查一次更新。齿轮菜单里可以立即检查或关闭自动检查，还可以通过「FanDial 的 GitHub 主页」反馈问题或给项目点 Star。自动检查不会触发安装。
 
 ## 调节风扇
 

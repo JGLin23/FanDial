@@ -8,11 +8,11 @@ FanDial shows fan speeds and CPU/GPU temperatures in your Mac’s menu bar. On s
 
 ## Download and install
 
-[**Download FanDial 1.0.1 for macOS (.dmg)**](https://github.com/JGLin23/FanDial/releases/download/v1.0.1/FanDial-1.0.1.dmg) · [All releases](https://github.com/JGLin23/FanDial/releases)
+[**Download FanDial 1.0.2 for macOS (.dmg)**](https://github.com/JGLin23/FanDial/releases/download/v1.0.2/FanDial-1.0.2.dmg) · [All releases](https://github.com/JGLin23/FanDial/releases)
 
 Requires macOS 14 or later. Supports Apple Silicon and Intel. Available sensors and fan controls vary by Mac model.
 
-1. Open `FanDial-1.0.1.dmg`. Drag **FanDial** on the left to **Applications** on the right.
+1. Open `FanDial-1.0.2.dmg`. Drag **FanDial** on the left to **Applications** on the right.
 2. Once the copy finishes, eject the FanDial disk image. Open **FanDial** from your Applications folder.
 3. Click the fan icon at the top right of the menu bar to open the panel. FanDial runs without a main window or a Dock icon.
 
@@ -20,9 +20,11 @@ Monitoring works without extra software. To change fan speeds, use an administra
 
 ## Updates
 
-**Upgrading from 1.0.0?** Select **Auto**, confirm all fans show **Automatic**, quit FanDial, then replace the app in **Applications** with the new version.
+If you have 1.0.0 or 1.0.1, perform one last manual upgrade. Select **Auto**, confirm each fan shows **Automatic**, then quit FanDial and replace the app in **Applications**.
 
-Starting with 1.0.1, FanDial checks GitHub for updates once a day. When a new version is available, a download arrow appears in the menu bar. Click the FanDial icon, then the update notice to open the release page. Use the gear menu to **Check for Updates…** or turn off **Automatically Check for Updates**. You choose when to download and install.
+Starting with 1.0.2, click **Update to … and restart** in the menu bar panel. FanDial downloads the DMG from GitHub, verifies it, returns fans it controls to Auto, installs the new version and restarts. Manual speeds are not reapplied. You can cancel during the download. If your Applications folder is read-only or the update cannot be verified, use the manual download link.
+
+By default FanDial checks for updates once a day. In the gear menu, you can check immediately, turn off automatic checks or open **FanDial on GitHub** to leave feedback or star the project. An automatic check never starts an installation.
 
 ## Fan controls
 

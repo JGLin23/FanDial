@@ -34,6 +34,12 @@ Only the latest release receives security fixes.
 
 Anything that lets a user or program make the helper do more than described above — for example write other SMC keys, set a speed outside a fan's range, run code or access files as root, or otherwise gain privileges — is a vulnerability. Please report it.
 
+## Application updates
+
+Since 1.0.2, selecting an update downloads the versioned DMG attached to the latest stable GitHub release. FanDial checks its byte count and SHA-256 against the release metadata and requires the disk image and app to be notarized and signed for the expected team and identifiers. It separately verifies the helper signature and hash.
+
+The app stages the replacement in a private directory on the same volume. It releases its own manual fan session and checks for automatic control before exchanging the bundles. If the replacement fails to launch, it attempts to restore the prior app. The updater runs with the current user's permissions. It does not install or modify the system helper. When a release changes the bundled helper, updating the installed helper still requires a separate administrator approval.
+
 ## Removing the helper
 
 Confirm Auto and quit FanDial before removal.
