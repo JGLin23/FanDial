@@ -8,15 +8,15 @@ FanDial shows fan speeds and CPU/GPU temperatures in your Mac’s menu bar. On s
 
 ## Download and install
 
-[**Download FanDial for macOS**](https://github.com/JGLin23/FanDial/releases/latest)
+[**Download FanDial 1.0.1 for macOS (.dmg)**](https://github.com/JGLin23/FanDial/releases/download/v1.0.1/FanDial-1.0.1.dmg) · [All releases](https://github.com/JGLin23/FanDial/releases)
 
-Under **Assets**, choose `FanDial-<version>.zip`. The **Source code** archives don’t contain the app.
+Requires macOS 14 or later. Supports Apple Silicon and Intel. Available sensors and fan controls vary by Mac model.
 
-Requires macOS 14 or later. The app is built for Apple Silicon and Intel. Available sensors and fan controls vary by Mac model.
+1. Open `FanDial-1.0.1.dmg`. Drag **FanDial** on the left to **Applications** on the right.
+2. Once the copy finishes, eject the FanDial disk image. Open **FanDial** from your Applications folder.
+3. Click the fan icon at the top right of the menu bar to open the panel. FanDial runs without a main window or a Dock icon.
 
-1. Unzip the download, move **FanDial** to **Applications**, then open it.
-2. Click the fan icon in the menu bar. You can check temperatures and fan speeds without installing anything else.
-3. To change fan speeds, sign in with an administrator account and click **Install Helper**. The [helper](SECURITY.md) runs as root.
+Monitoring works without extra software. To change fan speeds, use an administrator account and click **Install Helper**. The [helper](SECURITY.md) runs as root.
 
 ## Updates
 

@@ -8,15 +8,15 @@
 
 ## 下载与安装
 
-[**下载最新版 FanDial**](https://github.com/JGLin23/FanDial/releases/latest)
+[**下载 FanDial 1.0.1（DMG）**](https://github.com/JGLin23/FanDial/releases/download/v1.0.1/FanDial-1.0.1.dmg) · [全部版本](https://github.com/JGLin23/FanDial/releases)
 
-在 **Assets** 下选择 `FanDial-<版本号>.zip`。**Source code** 压缩包不含应用程序。
+需要 macOS 14 或更高版本，支持 Apple 芯片和 Intel。温度传感器和风扇控制功能因机型而异。
 
-需要 macOS 14 或更高版本。安装包同时包含 Apple 芯片和 Intel 版本。可读取的温度和可用的风扇控制功能因机型而异。
+1. 双击 `FanDial-1.0.1.dmg`，将左侧的 **FanDial** 拖到右侧的 **Applications（应用程序）**。
+2. 复制完成后，推出 FanDial 磁盘映像。在访达的「应用程序」中打开 **FanDial**。
+3. 点击屏幕右上方菜单栏的风扇图标打开面板。FanDial 启动时不会弹出主窗口，也不会在程序坞中常驻。
 
-1. 解压下载的文件，将 **FanDial** 拖入「应用程序」文件夹并打开。
-2. 点击菜单栏的风扇图标，即可查看温度和转速。只查看数据无需安装辅助程序。
-3. 如需调速，请使用管理员账户登录，点击「安装辅助程序」并授权。[辅助程序](SECURITY.md)以 root 权限运行。
+查看温度和转速无需额外安装。如需调速，请使用管理员账户点击「安装辅助程序」并授权。[辅助程序](SECURITY.md)以 root 权限运行。
 
 ## 更新
 
