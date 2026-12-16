@@ -12,15 +12,15 @@ FanDial shows fan speeds and CPU/GPU temperatures in your Mac’s menu bar. On s
 
 Requires macOS 14 or later. Supports Apple Silicon and Intel. Available sensors and fan controls vary by Mac model.
 
-1. Open `FanDial-1.0.2.dmg`. Drag **FanDial** on the left to **Applications** on the right.
-2. Once the copy finishes, eject the FanDial disk image. Open **FanDial** from your Applications folder.
+1. Open `FanDial-1.0.2.dmg` and double-click **Install FanDial**.
+2. Choose **Install and Open**. If an older version is running, choose **Quit and Update**. FanDial opens automatically when installation finishes. You can then eject the disk image.
 3. Click the fan icon at the top right of the menu bar to open the panel. FanDial runs without a main window or a Dock icon.
 
 Monitoring works without extra software. To change fan speeds, use an administrator account and click **Install Helper**. The [helper](SECURITY.md) runs as root.
 
 ## Updates
 
-If you have 1.0.0 or 1.0.1, perform one last manual upgrade. Select **Auto**, confirm each fan shows **Automatic**, then quit FanDial and replace the app in **Applications**.
+To upgrade from 1.0.0 or 1.0.1, download the DMG and run **Install FanDial**. If FanDial is running, the installer asks it to quit normally, then checks that the fans are back on Auto before replacing the app. If you already have 1.0.2, no reinstall is needed.
 
 Starting with 1.0.2, click **Update to … and restart** in the menu bar panel. FanDial downloads the DMG from GitHub, verifies it, returns fans it controls to Auto, installs the new version and restarts. Manual speeds are not reapplied. You can cancel during the download. If your Applications folder is read-only or the update cannot be verified, use the manual download link.
 
