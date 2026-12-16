@@ -18,6 +18,12 @@ Requires macOS 14 or later. The app is built for Apple Silicon and Intel. Availa
 2. Click the fan icon in the menu bar. You can check temperatures and fan speeds without installing anything else.
 3. To change fan speeds, sign in with an administrator account and click **Install Helper**. The [helper](SECURITY.md) runs as root.
 
+## Updates
+
+**Upgrading from 1.0.0?** Select **Auto**, confirm all fans show **Automatic**, quit FanDial, then replace the app in **Applications** with the new version.
+
+Starting with 1.0.1, FanDial checks GitHub for updates once a day. When a new version is available, a download arrow appears in the menu bar. Click the FanDial icon, then the update notice to open the release page. Use the gear menu to **Check for Updates…** or turn off **Automatically Check for Updates**. You choose when to download and install.
+
 ## Fan controls
 
 - **Auto** lets macOS control cooling. Choose **Low**, **Medium**, **High** or **Max** to set a manual speed.
@@ -36,6 +42,6 @@ sudo rm /Library/PrivilegedHelperTools/fandial-helper
 
 ---
 
-FanDial works offline and keeps your settings on your Mac. It’s free for [non-commercial use](LICENSE). For commercial licensing, [contact John Lin](mailto:johnlin.developer@gmail.com).
+Fan monitoring and control work offline. Your settings stay on your Mac. It’s free for [non-commercial use](LICENSE). For commercial licensing, [contact John Lin](mailto:johnlin.developer@gmail.com).
 
 [Privacy](PRIVACY.md) · [Security](SECURITY.md) · [Feedback](CONTRIBUTING.md) · [Notices](NOTICE)

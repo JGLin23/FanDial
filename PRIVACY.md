@@ -1,39 +1,31 @@
 # Privacy Policy
 
-Last updated: 2026-12-15
+Updated 16 December 2026
 
-This policy covers FanDial, a macOS menu bar app by John Lin, including its helper tool `fandial-helper`.
+FanDial is a macOS menu bar app by John Lin. This policy covers the app and its optional helper, `fandial-helper`.
 
-## Summary
+## Fan readings
 
-FanDial does not collect, sell or share any personal data, and it does not connect to the internet.
+FanDial reads fan speeds and temperatures from your Mac’s System Management Controller (SMC). These readings stay on your Mac while FanDial runs. The app does not save or upload them. Fan monitoring and control work offline. The helper never uses the network.
 
-## What FanDial reads
+## Update checks
 
-FanDial reads fan speeds and temperature sensors from your Mac's System Management Controller (SMC), to show them and to control the fans. These readings are used only on your Mac while the app runs. They are not saved and never leave your Mac.
+Starting with version 1.0.1, FanDial checks for updates once a day by default while the app is running. You can turn off **Automatically Check for Updates** in the gear menu. **Check for Updates…** still lets you request a single check.
 
-## What FanDial stores
+FanDial requests the [latest public release](https://api.github.com/repos/JGLin23/FanDial/releases/latest) from GitHub over HTTPS. GitHub receives your IP address and standard request information, including a user agent identifying FanDial. The request includes no fan readings, preferences, account credentials or unique device identifier. FanDial compares versions on your Mac.
 
-- **Settings**, in your macOS preferences (`~/Library/Preferences/com.johnlin.FanDial.plist`): what the menu bar shows, the last fan speed you chose, and whether the fans are linked.
-- **Launch at login**: if you turn on **Launch at Login**, macOS keeps that in its own login items list (System Settings → General → Login Items).
-- **The helper tool**, if you install it: `/Library/PrivilegedHelperTools/fandial-helper`. It stores no data.
+An available update appears in the menu bar and in the FanDial panel. If you follow the link, your browser opens GitHub. You decide whether to download and install the update. GitHub handles requests and downloads under its [privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-Uninstalling FanDial (see the [README](README.md#uninstall)) and deleting the preferences file removes everything FanDial stored.
+FanDial has no analytics, advertising, accounts, tracking or automatic crash reporting. Version 1.0.0 made no update requests.
 
-## What FanDial does not do
+## Local storage
 
-- No network connections: no analytics, crash reporting, advertising, tracking, accounts or update checks.
-- No access to your files, contacts, photos, location, camera, microphone or other personal information.
-- Links you choose to open, such as the license link in **About FanDial**, open in your web browser; FanDial itself sends nothing.
+- macOS preferences store your display and speed settings, fan linking, automatic update preference, last check time and the last stable version found during automatic checking.
+- If you enable **Launch at Login**, macOS keeps that setting in its login items list.
+- If installed, the helper lives at `/Library/PrivilegedHelperTools/fandial-helper`. It stores no data.
 
-## Where you download FanDial
-
-The site or package manager you download FanDial from (for example GitHub or Homebrew) may collect data under its own privacy policy. That is outside FanDial.
-
-## Changes
-
-If a future version adds anything that uses the network — for example update checks or crash reports — this policy will be updated before that version is released, and the change will be described here.
+See the [uninstall guide](README.md#uninstall) to remove the app and helper. macOS may retain the app’s preferences after removal.
 
 ## Contact
 
-Questions about this policy: [johnlin.developer@gmail.com](mailto:johnlin.developer@gmail.com)
+[Email John Lin](mailto:johnlin.developer@gmail.com) with questions about this policy.

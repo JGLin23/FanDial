@@ -18,6 +18,12 @@
 2. 点击菜单栏的风扇图标，即可查看温度和转速。只查看数据无需安装辅助程序。
 3. 如需调速，请使用管理员账户登录，点击「安装辅助程序」并授权。[辅助程序](SECURITY.md)以 root 权限运行。
 
+## 更新
+
+**从 1.0.0 升级**时，请先切回「自动」，确认所有风扇都显示「自动调节」，退出 FanDial，再用新版替换「应用程序」中的旧版。
+
+从 1.0.1 起，FanDial 默认每天向 GitHub 检查一次更新。发现新版后，菜单栏会出现下载箭头。点击 FanDial 图标，再点面板里的版本提示，即可打开下载页。齿轮菜单里可以手动「检查更新」，也可以关闭「自动检查更新」。应用不会自动下载或安装。
+
 ## 调节风扇
 
 - 选择「自动」可让 macOS 管理散热。选择「低速」「中速」「高速」或「全速」即可手动调速。
@@ -36,6 +42,6 @@ sudo rm /Library/PrivilegedHelperTools/fandial-helper
 
 ---
 
-FanDial 可离线使用，设置保存在本机。[非商业用途免费](LICENSE)。如需商业授权，请[联系 John Lin](mailto:johnlin.developer@gmail.com)。
+风扇监测和控制可以离线使用，设置保存在本机。[非商业用途免费](LICENSE)。如需商业授权，请[联系 John Lin](mailto:johnlin.developer@gmail.com)。
 
 [隐私政策](PRIVACY.md) · [安全说明](SECURITY.md) · [反馈指南](CONTRIBUTING.md) · [版权声明](NOTICE)

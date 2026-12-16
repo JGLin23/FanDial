@@ -32,7 +32,7 @@ Changing fan speeds requires root. The first time you use manual mode, FanDial a
 
 ## 5. Privacy
 
-FanDial does not connect to the internet and does not collect or upload any data. It only reads fan speeds and temperatures on your Mac, and stores your display and speed settings locally in the system preferences (UserDefaults).
+Fan speeds, temperatures and preferences stay on your Mac. From version 1.0.1, FanDial contacts GitHub to check for new releases once a day by default or when you request a check. GitHub receives standard connection information such as your IP address. You can turn off automatic checks in the gear menu. The helper never uses the network.
 
 ## 6. Trademarks
 
