@@ -8,7 +8,9 @@ FanDial shows fan speeds and CPU/GPU temperatures in your Mac’s menu bar. On s
 
 ## Download and install
 
-The first public release is in testing. Once it’s available, download `FanDial-<version>.zip` from [GitHub Releases](https://github.com/JGLin23/FanDial/releases). The **Source code** archives don’t contain the app.
+[**Download FanDial for macOS**](https://github.com/JGLin23/FanDial/releases/latest)
+
+Under **Assets**, choose `FanDial-<version>.zip`. The **Source code** archives don’t contain the app.
 
 Requires macOS 14 or later. The app is built for Apple Silicon and Intel. Available sensors and fan controls vary by Mac model.
 

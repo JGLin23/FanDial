@@ -8,7 +8,9 @@
 
 ## 下载与安装
 
-首个公开版本正在测试中。发布后，请从 [GitHub Releases](https://github.com/JGLin23/FanDial/releases) 下载 `FanDial-<版本号>.zip`。**Source code** 压缩包不含应用程序。
+[**下载最新版 FanDial**](https://github.com/JGLin23/FanDial/releases/latest)
+
+在 **Assets** 下选择 `FanDial-<版本号>.zip`。**Source code** 压缩包不含应用程序。
 
 需要 macOS 14 或更高版本。安装包同时包含 Apple 芯片和 Intel 版本。可读取的温度和可用的风扇控制功能因机型而异。
 
