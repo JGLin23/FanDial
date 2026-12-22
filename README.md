@@ -8,23 +8,23 @@ FanDial shows fan speeds and CPU/GPU temperatures in your Mac’s menu bar. On s
 
 ## Download and install
 
-[**Download FanDial 1.0.2 for macOS (.dmg)**](https://github.com/JGLin23/FanDial/releases/download/v1.0.2/FanDial-1.0.2.dmg) · [All releases](https://github.com/JGLin23/FanDial/releases)
+[**Download FanDial 1.0.3 for macOS (.dmg)**](https://github.com/JGLin23/FanDial/releases/download/v1.0.3/FanDial-1.0.3.dmg) · [All releases](https://github.com/JGLin23/FanDial/releases)
 
 Requires macOS 14 or later. Supports Apple Silicon and Intel. Available sensors and fan controls vary by Mac model.
 
-1. Open `FanDial-1.0.2.dmg` and double-click **Install FanDial**.
-2. Choose **Install and Open**. If an older version is running, choose **Quit and Update**. FanDial opens automatically when installation finishes. You can then eject the disk image.
-3. Click the fan icon at the top right of the menu bar to open the panel. FanDial runs without a main window or a Dock icon.
+**Already on 1.0.2?** Click the fan icon in the menu bar, choose **Check for Updates…** in the gear menu, then **Update to 1.0.3 and restart**. Only FanDial restarts.
 
-Monitoring works without extra software. To change fan speeds, use an administrator account and click **Install Helper**. The [helper](SECURITY.md) runs as root.
+1. For a new installation or a manual upgrade from 1.0.0 or 1.0.1, download the DMG above. If FanDial is running, select **Auto**, confirm all fans show **Automatic**, then quit FanDial.
+2. Open `FanDial-1.0.3.dmg` and drag FanDial to **Applications**. Choose **Replace** if prompted.
+3. Eject the disk image and open FanDial from Applications. Click the fan icon in the menu bar to open the panel. FanDial runs without a main window or a Dock icon.
+
+Monitoring works without extra software. For fan control, click **Install Helper** or **Update Helper** and approve the macOS prompt as an administrator. Version 1.0.3 includes a new [helper](SECURITY.md) that runs as root.
 
 ## Updates
 
-To upgrade from 1.0.0 or 1.0.1, download the DMG and run **Install FanDial**. If FanDial is running, the installer asks it to quit normally, then checks that the fans are back on Auto before replacing the app. If you already have 1.0.2, no reinstall is needed.
+Starting with 1.0.2, FanDial can download and verify the update, install it and restart. Before replacing the app, it returns fans it controls to Auto. Manual speeds stay off after restart. If the update fails, use the manual steps above.
 
-Starting with 1.0.2, click **Update to … and restart** in the menu bar panel. FanDial downloads the DMG from GitHub, verifies it, returns fans it controls to Auto, installs the new version and restarts. Manual speeds are not reapplied. You can cancel during the download. If your Applications folder is read-only or the update cannot be verified, use the manual download link.
-
-By default FanDial checks for updates once a day. In the gear menu, you can check immediately, turn off automatic checks or open **FanDial on GitHub** to leave feedback or star the project. An automatic check never starts an installation.
+FanDial checks daily by default. Version 1.0.3 retries a failed check after an hour or on wake. Automatic checks never start an installation. Use the gear menu to check now, turn off automatic checks or open the project on GitHub.
 
 ## Fan controls
 

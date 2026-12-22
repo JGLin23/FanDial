@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Updated 16 December 2026
+Updated 22 December 2026
 
 FanDial is a macOS menu bar app by John Lin. This policy covers the app and its optional helper, `fandial-helper`.
 
@@ -10,7 +10,7 @@ FanDial reads fan speeds and temperatures from your Mac’s System Management Co
 
 ## Update checks
 
-Starting with version 1.0.1, FanDial checks for updates once a day by default while the app is running. You can turn off **Automatically Check for Updates** in the gear menu. **Check for Updates…** still lets you request a single check.
+Starting with version 1.0.1, FanDial checks for updates once a day by default while the app is running. Starting with version 1.0.3, a check that fails is tried again after an hour or when your Mac wakes. You can turn off **Automatically Check for Updates** in the gear menu. **Check for Updates…** still lets you request a single check.
 
 FanDial requests the [latest public release](https://api.github.com/repos/JGLin23/FanDial/releases/latest) from GitHub over HTTPS. GitHub receives your IP address and standard request information, including a user agent identifying FanDial. The request includes no fan readings, preferences, account credentials or unique device identifier. FanDial compares versions on your Mac.
 
