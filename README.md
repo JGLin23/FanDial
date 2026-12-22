@@ -2,15 +2,23 @@
 
 # FanDial
 
-FanDial shows fan speeds and CPU/GPU temperatures in your Mac’s menu bar. On supported Macs, you can adjust individual fans or link them together.
+[![Latest release](https://img.shields.io/github/v/release/JGLin23/FanDial?style=flat&color=0969da)](https://github.com/JGLin23/FanDial/releases/latest)
+[![Release downloads](https://img.shields.io/github/downloads/JGLin23/FanDial/total?style=flat&color=0969da)](https://github.com/JGLin23/FanDial/releases)
+[![GitHub stars](https://img.shields.io/github/stars/JGLin23/FanDial?style=flat&color=0969da)](https://github.com/JGLin23/FanDial/stargazers)
 
-[简体中文](README.zh-CN.md) · [Report an issue](https://github.com/JGLin23/FanDial/issues/new/choose)
+See fan speeds alongside CPU and GPU temperatures in the Mac menu bar. On supported Macs, you can adjust one fan at a time or link them together.
 
-## Download and install
+[**Download FanDial 1.0.3 (.dmg)**](https://github.com/JGLin23/FanDial/releases/download/v1.0.3/FanDial-1.0.3.dmg) · [All releases](https://github.com/JGLin23/FanDial/releases) · [简体中文](README.zh-CN.md) · [Report an issue](https://github.com/JGLin23/FanDial/issues/new/choose)
 
-[**Download FanDial 1.0.3 for macOS (.dmg)**](https://github.com/JGLin23/FanDial/releases/download/v1.0.3/FanDial-1.0.3.dmg) · [All releases](https://github.com/JGLin23/FanDial/releases)
+macOS 14 or later · Apple Silicon and Intel · [Free for non-commercial use](LICENSE)
 
-Requires macOS 14 or later. Supports Apple Silicon and Intel. Available sensors and fan controls vary by Mac model.
+<p align="center">
+  <img src="docs/panel-en.png" width="320" alt="FanDial in Auto mode with two linked fans, sample RPM readings and CPU and GPU temperatures">
+</p>
+
+## Install
+
+FanDial 1.0.3 and its disk image are signed with a Developer ID certificate and notarized by Apple. Available sensors and fan controls vary by Mac model.
 
 **Already on 1.0.2?** Click the fan icon in the menu bar, choose **Check for Updates…** in the gear menu, then **Update to 1.0.3 and restart**. Only FanDial restarts.
 

@@ -2,15 +2,23 @@
 
 # FanDial
 
-在 Mac 菜单栏查看风扇转速和 CPU、GPU 温度。如果机型支持，还可以单独或同步调节风扇转速。
+[![最新版本](https://img.shields.io/github/v/release/JGLin23/FanDial?style=flat&color=0969da)](https://github.com/JGLin23/FanDial/releases/latest)
+[![安装包下载次数](https://img.shields.io/github/downloads/JGLin23/FanDial/total?style=flat&color=0969da)](https://github.com/JGLin23/FanDial/releases)
+[![GitHub 星标](https://img.shields.io/github/stars/JGLin23/FanDial?style=flat&color=0969da)](https://github.com/JGLin23/FanDial/stargazers)
 
-[English](README.md) · [反馈问题](https://github.com/JGLin23/FanDial/issues/new/choose)
+从 Mac 菜单栏查看风扇转速和 CPU、GPU 温度。在支持调速的机型上，你可以单独调节每台风扇，也可以让它们同步调速。
 
-## 下载与安装
+[**下载 FanDial 1.0.3（DMG）**](https://github.com/JGLin23/FanDial/releases/download/v1.0.3/FanDial-1.0.3.dmg) · [全部版本](https://github.com/JGLin23/FanDial/releases) · [English](README.md) · [反馈问题](https://github.com/JGLin23/FanDial/issues/new/choose)
 
-[**下载 FanDial 1.0.3（DMG）**](https://github.com/JGLin23/FanDial/releases/download/v1.0.3/FanDial-1.0.3.dmg) · [全部版本](https://github.com/JGLin23/FanDial/releases)
+macOS 14 或更高版本 · 支持 Apple 芯片和 Intel · [非商业用途免费](LICENSE)
 
-需要 macOS 14 或更高版本，支持 Apple 芯片和 Intel。温度传感器和风扇控制功能因机型而异。
+<p align="center">
+  <img src="docs/panel-zh-Hans.png" width="320" alt="FanDial 自动模式下的双风扇面板，显示示例转速和 CPU、GPU 温度">
+</p>
+
+## 安装
+
+FanDial 1.0.3 应用和 DMG 安装包均已使用 Developer ID 证书签名，并通过 Apple 公证。可用的传感器和调速功能因机型而异。
 
 **已安装 1.0.2？** 点击菜单栏风扇图标，选择齿轮菜单里的「检查更新…」，再点「更新至 1.0.3 并重启」。无需重启 Mac。
 
