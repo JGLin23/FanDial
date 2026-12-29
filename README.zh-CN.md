@@ -6,9 +6,9 @@
 [![安装包下载次数](https://img.shields.io/github/downloads/JGLin23/FanDial/total?style=flat&color=0969da)](https://github.com/JGLin23/FanDial/releases)
 [![GitHub 星标](https://img.shields.io/github/stars/JGLin23/FanDial?style=flat&color=0969da)](https://github.com/JGLin23/FanDial/stargazers)
 
-从 Mac 菜单栏查看风扇转速和 CPU、GPU 温度。在支持调速的机型上，你可以单独调节每台风扇，也可以让它们同步调速。
+FanDial 是一款 macOS 菜单栏应用，可以查看风扇转速和 CPU、GPU 温度。在支持调速的 Mac 上，你可以单独调节每台风扇，也可以让它们同步调速。
 
-[**下载 FanDial 1.0.3（DMG）**](https://github.com/JGLin23/FanDial/releases/download/v1.0.3/FanDial-1.0.3.dmg) · [全部版本](https://github.com/JGLin23/FanDial/releases) · [English](README.md) · [反馈问题](https://github.com/JGLin23/FanDial/issues/new/choose)
+[**下载 FanDial 1.0.3（DMG）**](https://github.com/JGLin23/FanDial/releases/download/v1.0.3/FanDial-1.0.3.dmg) · [官方网站（英文）](https://fandial.pages.dev/) · [全部版本](https://github.com/JGLin23/FanDial/releases) · [English](README.md) · [反馈问题](https://github.com/JGLin23/FanDial/issues/new/choose)
 
 macOS 14 或更高版本 · 支持 Apple 芯片和 Intel · [非商业用途免费](LICENSE)
 
@@ -52,6 +52,6 @@ sudo rm /Library/PrivilegedHelperTools/fandial-helper
 
 ---
 
-风扇监测和控制可以离线使用，设置保存在本机。[非商业用途免费](LICENSE)。如需商业授权，请[联系 John Lin](mailto:johnlin.developer@gmail.com)。
+风扇监测和控制可以离线使用，设置保存在本机。[非商业用途免费](LICENSE)。如需商业授权，请[联系 John L](mailto:johnlin.developer@gmail.com)。
 
 [隐私政策](PRIVACY.md) · [安全说明](SECURITY.md) · [反馈指南](CONTRIBUTING.md) · [版权声明](NOTICE)

@@ -6,9 +6,9 @@
 [![Release downloads](https://img.shields.io/github/downloads/JGLin23/FanDial/total?style=flat&color=0969da)](https://github.com/JGLin23/FanDial/releases)
 [![GitHub stars](https://img.shields.io/github/stars/JGLin23/FanDial?style=flat&color=0969da)](https://github.com/JGLin23/FanDial/stargazers)
 
-See fan speeds alongside CPU and GPU temperatures in the Mac menu bar. On supported Macs, you can adjust one fan at a time or link them together.
+FanDial is a macOS menu bar app that shows fan speeds and CPU and GPU temperatures. On supported Macs, you can adjust each fan separately or link them together.
 
-[**Download FanDial 1.0.3 (.dmg)**](https://github.com/JGLin23/FanDial/releases/download/v1.0.3/FanDial-1.0.3.dmg) · [All releases](https://github.com/JGLin23/FanDial/releases) · [简体中文](README.zh-CN.md) · [Report an issue](https://github.com/JGLin23/FanDial/issues/new/choose)
+[**Download FanDial 1.0.3 (.dmg)**](https://github.com/JGLin23/FanDial/releases/download/v1.0.3/FanDial-1.0.3.dmg) · [Official Website](https://fandial.pages.dev/) · [All releases](https://github.com/JGLin23/FanDial/releases) · [简体中文](README.zh-CN.md) · [Report an issue](https://github.com/JGLin23/FanDial/issues/new/choose)
 
 macOS 14 or later · Apple Silicon and Intel · [Free for non-commercial use](LICENSE)
 
@@ -52,6 +52,6 @@ sudo rm /Library/PrivilegedHelperTools/fandial-helper
 
 ---
 
-Fan monitoring and control work offline. Your settings stay on your Mac. It’s free for [non-commercial use](LICENSE). For commercial licensing, [contact John Lin](mailto:johnlin.developer@gmail.com).
+Fan monitoring and control work offline. Your settings stay on your Mac. It’s free for [non-commercial use](LICENSE). For commercial licensing, [contact John L](mailto:johnlin.developer@gmail.com).
 
 [Privacy](PRIVACY.md) · [Security](SECURITY.md) · [Feedback](CONTRIBUTING.md) · [Notices](NOTICE)
