@@ -1,6 +1,6 @@
 # FanDial
 
-> A native macOS menu bar utility by John Lin for checking CPU and GPU temperatures and monitoring and adjusting fan speeds. Free for non-commercial use. Closed source.
+> A native macOS menu bar utility by John L for checking CPU and GPU temperatures and monitoring and adjusting fan speeds. Free for non-commercial use. Closed source.
 
 Requires macOS 14 or later on Apple silicon or Intel. Sensor availability and write support depend on the Mac model. Monitoring works without the optional administrator-approved helper. Manual control requires it. Use only one fan control app at a time. Select Auto to return control to macOS.
 
