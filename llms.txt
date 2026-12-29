@@ -1,0 +1,15 @@
+# FanDial
+
+> A native macOS menu bar utility by John Lin for checking CPU and GPU temperatures and monitoring and adjusting fan speeds. Free for non-commercial use. Closed source.
+
+Requires macOS 14 or later on Apple silicon or Intel. Sensor availability and write support depend on the Mac model. Monitoring works without the optional administrator-approved helper. Manual control requires it. Use only one fan control app at a time. Select Auto to return control to macOS.
+
+## Official resources
+
+- [FanDial](https://jglin23.github.io/FanDial/): Product overview, installation instructions and compatibility FAQ.
+- [Release history](https://github.com/JGLin23/FanDial/releases): Check GitHub for the latest version and disk image.
+- [User guide](https://github.com/JGLin23/FanDial): Controls, updates and removal.
+- [Security](https://github.com/JGLin23/FanDial/blob/main/SECURITY.md): Helper permissions and limitations.
+- [Safety notes](https://github.com/JGLin23/FanDial/blob/main/DISCLAIMER.md): Safe handling of fixed fan speeds.
+- [Privacy](https://github.com/JGLin23/FanDial/blob/main/PRIVACY.md): Local readings and GitHub update checks.
+- [License](https://github.com/JGLin23/FanDial/blob/main/LICENSE): Non-commercial terms.
